@@ -1,6 +1,6 @@
 package enumerablecomparable
 
-import "golinq/linq"
+import "github.com/uf-fipper/golinq/linq"
 
 func (en *EnumerableComparable[T]) AggregateBySelfT(
 	selector func(T) T,

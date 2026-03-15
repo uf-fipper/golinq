@@ -1,6 +1,6 @@
 package enumerablecomparable
 
-import "golinq/linq"
+import "github.com/uf-fipper/golinq/linq"
 
 // 导出为 HashSet
 func (en *EnumerableComparable[T]) ToHashSet() linq.HashSet[T] {

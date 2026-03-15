@@ -1,7 +1,7 @@
 package enumerablecomparable
 
 import (
-	"golinq/linq"
+	"github.com/uf-fipper/golinq/linq"
 	"iter"
 )
 

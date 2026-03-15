@@ -1,7 +1,7 @@
 package linqtests
 
 import (
-	"golinq/linq"
+	"github.com/uf-fipper/golinq/linq"
 	"testing"
 
 	"github.com/stretchr/testify/assert"

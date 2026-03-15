@@ -1,6 +1,6 @@
 package linqtests
 
-import "golinq/linq"
+import "github.com/uf-fipper/golinq/linq"
 
 type T2[K, V any] linq.Tuple2[K, V]
 

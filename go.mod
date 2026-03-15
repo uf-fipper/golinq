@@ -1,4 +1,4 @@
-module golinq
+module github.com/uf-fipper/golinq
 
 go 1.25.4
 
