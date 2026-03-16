@@ -1,8 +1,9 @@
 package enumerableslicetests
 
 import (
-	enumerableslice "github.com/uf-fipper/golinq/other_enumerables/enumerable_slice"
 	"testing"
+
+	enumerableslice "github.com/uf-fipper/golinq/other_enumerables/enumerable_slice"
 
 	"github.com/stretchr/testify/assert"
 )
@@ -16,6 +17,13 @@ func TestLast(t *testing.T) {
 
 func TestLastEmpty(t *testing.T) {
 	en := enumerableslice.NewEnumerableSlice([]int{})
+	value, ok := en.Last()
+	assert.False(t, ok)
+	assert.Equal(t, 0, value)
+}
+
+func TestLastNil(t *testing.T) {
+	en := enumerableslice.NewEnumerableSlice[int](nil)
 	value, ok := en.Last()
 	assert.False(t, ok)
 	assert.Equal(t, 0, value)

@@ -1,8 +1,9 @@
 package enumerableslicetests
 
 import (
-	enumerableslice "github.com/uf-fipper/golinq/other_enumerables/enumerable_slice"
 	"testing"
+
+	enumerableslice "github.com/uf-fipper/golinq/other_enumerables/enumerable_slice"
 
 	"github.com/stretchr/testify/assert"
 )
@@ -13,6 +14,9 @@ func TestCount(t *testing.T) {
 
 	en2 := enumerableslice.NewEnumerableSlice([]int{})
 	assert.Equal(t, 0, en2.Count())
+
+	en3 := enumerableslice.NewEnumerableSlice[int](nil)
+	assert.Equal(t, 0, en3.Count())
 }
 
 func TestCountString(t *testing.T) {

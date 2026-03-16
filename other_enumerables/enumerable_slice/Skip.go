@@ -5,7 +5,7 @@ func (en *EnumerableSlice[T]) Skip(count int) *EnumerableSlice[T] {
 		return en
 	}
 	if len(en.slice) < count {
-		return NewEnumerableSlice([]T{})
+		return NewEnumerableSlice[T](nil)
 	}
 	subSlice := en.slice[count:]
 	return NewEnumerableSlice(subSlice)

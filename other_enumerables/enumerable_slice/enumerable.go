@@ -1,8 +1,9 @@
 package enumerableslice
 
 import (
-	"github.com/uf-fipper/golinq/linq"
 	"iter"
+
+	"github.com/uf-fipper/golinq/linq"
 )
 
 type EnumerableSlice[T any] struct {
@@ -11,11 +12,8 @@ type EnumerableSlice[T any] struct {
 	slice []T
 }
 
-// 请勿在外部再修改slice，否则可能导致迭代错误
+// slice可以传null，将返回一个空迭代器
 func NewEnumerableSlice[T any](slice []T) *EnumerableSlice[T] {
-	if slice == nil {
-		slice = []T{}
-	}
 	result := &EnumerableSlice[T]{
 		slice: slice,
 	}
