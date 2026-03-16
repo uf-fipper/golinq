@@ -1,8 +1,9 @@
 package enumerableslice
 
 import (
-	"github.com/uf-fipper/golinq/linq"
 	"iter"
+
+	"github.com/uf-fipper/golinq/linq"
 )
 
 func (en *EnumerableSlice[T]) Reverse() *linq.Enumerable[T] {

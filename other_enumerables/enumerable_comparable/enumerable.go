@@ -1,8 +1,9 @@
 package enumerablecomparable
 
 import (
-	"github.com/uf-fipper/golinq/linq"
 	"iter"
+
+	"github.com/uf-fipper/golinq/linq"
 )
 
 // 泛型为可比较对象的可迭代对象协议

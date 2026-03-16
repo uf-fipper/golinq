@@ -1,10 +1,11 @@
 package enumerablecomparabletests
 
 import (
-	"github.com/uf-fipper/golinq/linq"
-	enumerablecomparable "github.com/uf-fipper/golinq/other_enumerables/enumerable_comparable"
 	"iter"
 	"testing"
+
+	"github.com/uf-fipper/golinq/linq"
+	enumerablecomparable "github.com/uf-fipper/golinq/other_enumerables/enumerable_comparable"
 
 	"github.com/stretchr/testify/assert"
 )

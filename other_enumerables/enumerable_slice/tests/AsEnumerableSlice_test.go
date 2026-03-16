@@ -1,9 +1,10 @@
 package enumerableslicetests
 
 import (
+	"testing"
+
 	"github.com/uf-fipper/golinq/linq"
 	enumerableslice "github.com/uf-fipper/golinq/other_enumerables/enumerable_slice"
-	"testing"
 
 	"github.com/stretchr/testify/assert"
 )
