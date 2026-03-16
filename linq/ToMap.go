@@ -6,11 +6,10 @@ func ToMap[T any, K comparable, V any](
 	keySelector func(obj T) K,
 	valueSelector func(obj T) V,
 ) map[K]V {
-	precap := 0
 	if c, ok := en.(ICollection[T]); ok {
-		precap = c.Len()
+		return ToMapWithCap(en, keySelector, valueSelector, c.Len())
 	}
-	return ToMapWithCap(en, keySelector, valueSelector, precap)
+	return ToMapWithCap(en, keySelector, valueSelector, 0)
 }
 
 func ToMapWithCap[T any, K comparable, V any](

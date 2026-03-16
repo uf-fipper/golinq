@@ -1,11 +1,10 @@
 package linq
 
 func ToSlice[T any](en IEnumerable[T]) []T {
-	precap := 0
 	if c, ok := en.(ICollection[T]); ok {
-		precap = c.Len()
+		return ToSliceWithCap(en, c.Len())
 	}
-	return ToSliceWithCap(en, precap)
+	return ToSliceWithCap(en, 0)
 }
 
 func ToSliceWithCap[T any](en IEnumerable[T], cap int) []T {
